@@ -1,0 +1,18 @@
+﻿# Frontend
+scholar-crm-front/node_modules/
+scholar-crm-front/dist/
+scholar-crm-front/.env
+scholar-crm-front/.env.local
+
+# Backend
+scholar-crm-back/vendor/
+scholar-crm-back/var/
+scholar-crm-back/.env
+scholar-crm-back/.env.local
+scholar-crm-back/.env.*.local
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
